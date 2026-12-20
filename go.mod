@@ -3,18 +3,18 @@ module github.com/getjump/airbag
 go 1.27.1
 
 require (
-	cel.dev/cel-go v0.33.4
-	github.com/charmbracelet/x/ansi v0.12.0
-	github.com/charmbracelet/x/vt v0.1.1
-	github.com/coder/websocket v1.8.15
+	cel.dev/cel-go v0.33.5
+	github.com/charmbracelet/x/ansi v0.12.1
+	github.com/charmbracelet/x/vt v0.1.2
+	github.com/coder/websocket v1.8.16
 	github.com/creack/pty v1.1.24
 	github.com/cyphar/filepath-securejoin v0.7.0
 	github.com/go-git/go-billy/v5 v5.9.2
 	github.com/hanwen/go-fuse/v2 v2.12.1
-	github.com/willscott/go-nfs v0.0.4
-	github.com/willscott/go-nfs-client v0.0.0-20240104095149-b44639837b00
+	github.com/willscott/go-nfs v0.1.0
+	github.com/willscott/go-nfs-client v0.0.0-20261119163802-435f28074572
 	go.uber.org/goleak v1.3.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	gopkg.in/yaml.v3 v3.0.1
 	modernc.org/sqlite v1.64.0
 	mvdan.cc/sh/v3 v3.15.0
